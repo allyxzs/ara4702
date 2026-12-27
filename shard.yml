@@ -1,0 +1,10 @@
+name: ara4702
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Street Theatre Chronicler — street theatre chronicler with timeline, milestones, notes and retrospective (ARA 4702, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4702:
+    main: src/main.cr
